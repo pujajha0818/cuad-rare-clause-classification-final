@@ -1,0 +1,13 @@
+model,method,macro_f1,frequent,medium,rare,val_rare
+bert,backtranslate,0.160,0.055,0.214,0.107,0.070
+bert,focal,0.290,0.087,0.353,0.294,0.380
+bert,oversample,0.122,0.052,0.126,0.171,0.221
+bert,weighted,0.333,0.066,0.364,0.481,0.586
+roberta,backtranslate,0.164,0.011,0.139,0.365,0.303
+roberta,focal,0.198,0.011,0.169,0.443,0.567
+roberta,oversample,0.150,0.007,0.097,0.421,0.534
+roberta,weighted,0.206,0.002,0.152,0.533,0.647
+legalbert,backtranslate,0.143,0.004,0.113,0.348,0.367
+legalbert,focal,0.204,0.006,0.165,0.485,0.519
+legalbert,oversample,0.156,0.003,0.102,0.437,0.516
+legalbert,weighted,0.210,-0.003,0.150,0.563,0.605

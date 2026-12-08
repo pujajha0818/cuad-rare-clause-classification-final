@@ -1,0 +1,2 @@
+clauses,no-clause,rare-category positives,share no-clause in subset,share no-clause in full test,test rows all inside test set,text matches rebuilt test rows
+1000,277,85,0.277,0.5,True,True

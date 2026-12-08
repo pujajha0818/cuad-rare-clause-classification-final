@@ -1,0 +1,10 @@
+comparison,seeds (A/B),macro-F1 diff,diff 95% CI,bootstrap p,rare-F1 diff,rare bootstrap p,Wilcoxon p (per-category seed 42),bootstrap p (Holm),rare p (Holm),significant after Holm (macro-F1)
+RQ1 LEGAL-BERT vs BERT (baseline loss),3/3,0.172,"[0.158, 0.184]",0.002,0.016,0.2617,0.0,0.018,0.5234,True
+RQ1 LEGAL-BERT vs RoBERTa (baseline loss),3/3,0.022,"[0.008, 0.036]",0.002,0.026,0.044,0.5304,0.018,0.264,True
+RQ1 RoBERTa vs BERT (baseline loss),3/3,0.151,"[0.137, 0.164]",0.002,-0.009,0.5495,0.0,0.018,0.5495,True
+RQ1 LEGAL-BERT vs RoBERTa (class weighting),3/3,0.024,"[0.006, 0.043]",0.01,0.049,0.1139,0.1162,0.02,0.3595,True
+RQ1 LEGAL-BERT vs BERT (class weighting),3/3,0.044,"[0.022, 0.065]",0.002,0.083,0.0739,0.0019,0.018,0.3595,True
+RQ2 class weighting vs focal (LEGAL-BERT),3/3,0.003,"[-0.013, 0.018]",0.7193,0.064,0.0719,0.6374,0.7193,0.3595,False
+RQ2 BERT class weighting vs baseline,3/3,0.33,"[0.304, 0.354]",0.002,0.478,0.002,0.0,0.018,0.018,True
+RQ2 RoBERTa class weighting vs baseline,3/3,0.199,"[0.168, 0.225]",0.002,0.521,0.002,0.0,0.018,0.018,True
+RQ2 LEGAL-BERT class weighting vs baseline,3/3,0.202,"[0.173, 0.226]",0.002,0.545,0.002,0.0,0.018,0.018,True

@@ -1,0 +1,4 @@
+run,macro-F1 (all test),macro-F1 (duplicates removed)
+legalbert_weighted_s13,0.692,0.691
+legalbert_weighted_s42,0.714,0.712
+legalbert_weighted_s7,0.707,0.706

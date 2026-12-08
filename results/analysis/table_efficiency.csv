@@ -1,0 +1,4 @@
+model,Mean training time (min),Inference time (s per 1000 clauses),Training cost per run (USD 2xT4),Inference cost per 1000 clauses (USD 2xT4)
+BERT,20.06,8.5,0.234,0.00165
+RoBERTa,20.51,7.66,0.239,0.00149
+LEGAL-BERT,19.9,8.53,0.232,0.00166

@@ -1,0 +1,16 @@
+model,method,val_macro_f1,val_rare
+legalbert,weighted,0.752,0.632
+roberta,weighted,0.736,0.65
+legalbert,focal,0.731,0.545
+roberta,focal,0.726,0.569
+bert,weighted,0.707,0.597
+legalbert,oversample,0.701,0.543
+legalbert,backtranslate,0.68,0.394
+roberta,oversample,0.671,0.537
+bert,focal,0.646,0.391
+roberta,backtranslate,0.645,0.305
+legalbert,ce,0.5,0.027
+bert,backtranslate,0.48,0.081
+roberta,ce,0.476,0.002
+bert,oversample,0.458,0.232
+bert,ce,0.334,0.011

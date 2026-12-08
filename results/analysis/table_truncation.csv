@@ -1,0 +1,4 @@
+model,median tokens,95th percentile,max,% > 128,% > 256,% > 512
+BERT,42,140,1478,6.40,0.94,0.07
+RoBERTa,42,141,652,6.39,0.88,0.03
+LEGAL-BERT,41,137,1479,5.99,0.87,0.07

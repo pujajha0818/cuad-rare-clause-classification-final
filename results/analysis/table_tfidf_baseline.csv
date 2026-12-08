@@ -1,0 +1,2 @@
+system,macro-F1,frequent,rare,macro-F1 95% CI
+TF-IDF + logistic regression (classical baseline),0.656,0.815,0.531,"[0.609, 0.679]"

@@ -1,0 +1,2 @@
+comparison,macro-F1 diff,95% CI,bootstrap p
+legalbert_weighted_s42 + legalbert_focal_s42 + tfidf (selected on validation) vs legalbert_weighted_s42,0.011,"[-0.013, 0.037]",0.386

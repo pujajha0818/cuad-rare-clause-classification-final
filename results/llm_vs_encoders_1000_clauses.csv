@@ -1,0 +1,12 @@
+system,setting,macro_f1,micro_f1,rare_f1,cost_usd_per_1000_clauses,sec_per_clause
+Gemini 3.5 Flash,zero-shot,0.798,0.808,0.764,2.05,1.67
+Gemini 3.5 Flash,few-shot,0.79,0.802,0.757,2.08,0.8
+Gemini 3.1 Flash-Lite,few-shot,0.773,0.777,0.775,0.07,0.28
+Gemini 3.1 Flash-Lite,zero-shot,0.764,0.779,0.73,0.07,
+GPT-4.1,zero-shot,0.741,0.755,0.709,0.48,0.11
+GPT-4.1,few-shot,0.723,0.741,0.676,0.52,0.13
+GPT-4.1-mini,zero-shot,0.706,0.724,0.703,0.1,0.14
+GPT-4.1-mini,few-shot,0.696,0.725,0.651,0.1,0.13
+LEGAL-BERT + class weighting (seed 42),fine-tuned,0.737,0.746,0.681,0,0.009
+LEGAL-BERT + focal loss (seed 42),fine-tuned,0.737,0.765,0.603,0,0.009
+RoBERTa + class weighting (seed 42),fine-tuned,0.709,0.731,0.564,0,0.008

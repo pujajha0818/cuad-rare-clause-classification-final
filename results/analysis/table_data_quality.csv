@@ -1,0 +1,11 @@
+check,result
+contracts in CUAD,510
+paragraphs per contract,all 510 contracts have exactly 1 paragraph
+annotations (answers),13823
+offset mismatches,0
+contracts with no clause annotations (not in dataset),21
+categories whose frequency group changes if computed on training data only,none
+test examples whose exact text also appears in train/val,25 of 3364 (0.7%)
+negative share per split,train 0.5; val 0.5; test 0.5
+categories with 0 test examples,Price Restrictions
+"seed rank stability (mean Kendall tau over seed pairs, 15 configurations)",0.82

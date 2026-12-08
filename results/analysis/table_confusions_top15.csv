@@ -1,0 +1,16 @@
+true category,group,missed,most often predicted instead
+Exclusivity,medium,37,(no clause predicted) (18); License Grant (10)
+Post-Termination Services,medium,28,(no clause predicted) (14); License Grant (3)
+Non-Transferable License,medium,24,Anti-Assignment (13); License Grant (8)
+Change Of Control,medium,24,Anti-Assignment (10); (no clause predicted) (9)
+License Grant,frequent,24,(no clause predicted) (15); Exclusivity (5)
+Ip Ownership Assignment,medium,21,(no clause predicted) (12); Post-Termination Services
+Cap On Liability,frequent,20,(no clause predicted) (19); Liquidated Damages
+Revenue/Profit Sharing,medium,20,(no clause predicted) (14); Minimum Commitment
+Competitive Restriction Exception,medium,19,(no clause predicted) (7); Non-Compete (6)
+Affiliate License-Licensee,medium,19,License Grant (13); Affiliate License-Licensor
+Anti-Assignment,frequent,17,(no clause predicted) (9); Change Of Control (3)
+Rofr/Rofo/Rofn,medium,17,(no clause predicted) (7); Change Of Control (4)
+Termination For Convenience,medium,16,(no clause predicted) (12); Post-Termination Services
+Minimum Commitment,medium,15,(no clause predicted) (11); Change Of Control (2)
+Volume Restriction,medium,11,Minimum Commitment (4); (no clause predicted) (4)

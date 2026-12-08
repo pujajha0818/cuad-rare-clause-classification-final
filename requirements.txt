@@ -1,0 +1,12 @@
+# Environment used for all experiments: Kaggle Python notebook image (Nov 2026), GPU T4 x2.
+# Only transformers was pinned explicitly; the other packages are the versions shipped with that Kaggle image.
+transformers==5.20.2
+torch
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+lime            # Notebook 4 (installed at run time if missing)
+openai          # Notebook 3 (LLM comparison)
+google-genai    # Notebook 3 (LLM comparison)

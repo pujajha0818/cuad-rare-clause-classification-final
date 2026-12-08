@@ -1,0 +1,16 @@
+model,method,n_seeds,macro_f1_mean,macro_f1_sd,rare_f1_mean,rare_f1_sd
+bert,ce,3,0.323,0.064,0.016,0.02
+bert,weighted,3,0.656,0.018,0.497,0.085
+bert,focal,3,0.613,0.027,0.31,0.061
+bert,oversample,3,0.445,0.045,0.187,0.064
+bert,backtranslate,3,0.483,0.052,0.123,0.024
+roberta,ce,3,0.472,0.003,0.008,0.002
+roberta,weighted,3,0.678,0.004,0.541,0.037
+roberta,focal,3,0.671,0.006,0.451,0.017
+roberta,oversample,3,0.622,0.016,0.428,0.051
+roberta,backtranslate,3,0.636,0.02,0.373,0.086
+legalbert,ce,3,0.494,0.028,0.035,0.032
+legalbert,weighted,3,0.705,0.011,0.597,0.037
+legalbert,focal,3,0.698,0.014,0.519,0.048
+legalbert,oversample,3,0.65,0.022,0.472,0.082
+legalbert,backtranslate,3,0.637,0.01,0.383,0.007
